@@ -96,43 +96,33 @@ O protótipo do DelBicos no Figma serve como uma demonstração visual interativ
 
 ## 📝 Project Structure
 
-O DelBicos tem três repositórios: o aplicativo, a API e a documentação. O app não é fronteira de segurança: a regra de negócio e a validação ficam na API.
-
 ```
-DelBicos
-├── frontend                  # github.com/DelBicos/frontend
-│  └── src
-│     ├── components          # ui (visual), layout (estrutura) e features (comportamento)
-│     ├── screens             # public (feed, busca, checkout, login) e private
-│     │                       # (admin, chat, chatbot, client, professional, tickets)
-│     ├── stores              # Zustand: único lugar que chama a API
-│     ├── hooks, lib, utils   # Voz, socket, Stripe, mapas, logger e funções puras
-│     ├── theme               # Claro, escuro e alto contraste
-│     └── api                 # Legado (auth, chatbot, payments)
-├── backend                   # github.com/DelBicos/backend
-│  ├── server.ts              # Ambiente, bancos, crons e HTTP + Socket.io
-│  ├── src
-│  │  ├── routes, controllers # Endpoints (Swagger em /docs)
-│  │  ├── services            # Regra de negócio e integrações (Stripe, e-mail, storage, voz, NLP)
-│  │  ├── models, middlewares # Sequelize e segurança
-│  │  ├── jobs, realtime      # Crons e Socket.io (chat e rastreamento de localização)
-│  │  └── config, utils, ...  # Ambiente, templates, erros e tipos
-│  ├── migrations, seeders    # Schema e dados iniciais
-│  └── nlp-service            # Python (FastAPI): intenção (TF-IDF + SVM) e busca semântica
-└── docs                      # github.com/DelBicos/docs: PDFs por semestre (semester1 a semester6)
+frontend
+├── src
+│  ├── api             # Legado (auth, chatbot, pagamentos). Chamadas novas vão para as stores
+│  ├── assets          # Imagens e fontes
+│  ├── components
+│  │  ├── features     # Componentes com regra de negócio (agenda, gestão do agendamento...)
+│  │  ├── layout       # Cabeçalho, navegação inferior, container de página
+│  │  └── ui           # Peças reutilizáveis (botão, campos, selo de verificado...)
+│  ├── config          # Variáveis de ambiente do app
+│  ├── hooks           # Hooks reutilizáveis (voz, sockets de chat e localização, sessão do chatbot)
+│  ├── lib             # Integrações de plataforma (HTTP, Stripe, upload, logger) e regras espelhadas do servidor
+│  ├── utils           # Funções puras (erros, formatação, estilos só-web, nomes de ícones)
+│  ├── screens         # Telas e navegação (public / private: admin, chat, chatbot, client, professional, tickets)
+│  ├── stores          # Estado global (Zustand) e único lugar que fala com a API
+│  └── theme           # Cores e temas (claro, escuro, alto contraste)
+├── patches            # Correções de dependências aplicadas no npm install (patch-package)
+├── docs               # Guias e relatórios
+├── public             # Configuração do site estático
+├── nginx              # Templates do contêiner de produção
+├── scripts            # Scripts do Android (Gradle) e de sincronização das regras
+├── app.json           # Configuração do Expo (plugins, permissões)
+└── .agents/rules      # Regras de arquitetura do projeto (fonte do CLAUDE.md e AGENTS.md)
 ```
 
-**Hospedagem no Azure.**
-
-| Parte | Onde roda |
-| --- | --- |
-| Site (web) | Site estático em uma Storage Account, gerado com `expo export`, em [azure.delbicos.com.br](https://azure.delbicos.com.br) |
-| API e `nlp-service` | Azure App Service |
-| Dados do negócio | PostgreSQL (Sequelize) |
-| Chat | Cosmos DB com API para MongoDB (Mongoose) |
-| Arquivos e segredos | Blob Storage e Key Vault |
-
-Pagamentos no Stripe, chat e rastreamento em tempo real por Socket.io, transcrição de voz no Azure Speech.
+> As pastas `ios/` e `android/` são **geradas** (`expo prebuild`) e não são versionadas.
+> `npm run ios` / `npm run android` criam a pasta sozinhos; a fonte de verdade é o `app.json`.
 
 <br>
 
