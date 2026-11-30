@@ -1,135 +1,165 @@
 <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/DelBicos/frontend/raw/main/assets/DelBicos_git.png">
-      <source media="(prefers-color-scheme: light)" srcset="https://github.com/DelBicos/frontend/raw/main/assets/DelBicos_LogoH.png">
-      <img alt="Shows a black logo in light color mode and a white one in dark color mode." src="https://github.com/DelBicos/frontend/raw/main/assets/DelBicos_git.png">
-    </picture>
+  <img src="assets/banner.svg" alt="DelBicos: o bico certo, pertinho de você" width="100%">
 </p>
 
 <p align="center">
-  <a href="#-about">About</a> |
-  <a href="#-apresentação">Apresentação</a> |
-  <a href="#-prototype">Prototype</a> |
-  <a href="#️-tecnologies">Tecnologies</a> |
-  <a href="#-team">Team</a> |
-  <a href="#-project-structure">Project Structure</a> |
-  <a href="#-repositórios">Repositórios</a> |
-  <a href="https://github.com/DelBicos/frontend">Frontend</a> |
-  <a href="https://github.com/DelBicos/backend">Backend</a> |
-  <a href="https://github.com/DelBicos/docs">Docs</a>
+  <a href="https://azure.delbicos.com.br"><img src="https://img.shields.io/badge/▶_Abrir_o_app-FC8200?style=for-the-badge" alt="Abrir o app"></a>
+  <a href="https://www.figma.com/proto/1xZfYHmDwbr9aaqoh5ddxN/DelBicosV2?node-id=1364-969&t=tZpzceJg13szkrPk-1"><img src="https://img.shields.io/badge/Protótipo-005A93?style=for-the-badge&logo=figma&logoColor=white" alt="Protótipo no Figma"></a>
+  <a href="https://github.com/DelBicos/docs"><img src="https://img.shields.io/badge/Documentação-005A93?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentação"></a>
+  <img src="https://img.shields.io/badge/status-em_desenvolvimento-FFE3BF?style=for-the-badge&labelColor=0A4C7A" alt="Status: em desenvolvimento">
 </p>
 
-# 💻 About
+<br>
 
-DelBicos (Delivery de Bicos) conecta clientes e trabalhadores informais da mesma vizinhança. O produto é um aplicativo [Expo](https://expo.dev) (React Native) para Android, iOS e web. A API fica no repositório [DelBicos/backend](https://github.com/DelBicos/backend).
+## 🏘️ O que é o DelBicos
 
-Profissionais informais, de diversas vertentes, têm muita dificuldade para adquirir clientes na sua região de atuação, muitas vezes tendo que se deslocar por longas distâncias para chegar aos seus clientes, quando não o inverso. Enquanto que na outra ponta, clientes que se mudaram há pouco tempo para a região encontram muita dificuldade e insegurança ao procurar por profissionais confiáveis para realizar tarefas em suas residências.
+**DelBicos** (Delivery de Bicos) aproxima quem precisa de um serviço de quem sabe fazer, **na mesma vizinhança**.
 
-Ao solucionar esse problema, notaria-se também os seguintes benefícios para a sociedade:
+Profissionais informais têm dificuldade para conseguir clientes perto de onde atuam. E quem acabou de se mudar não sabe em quem confiar para um conserto em casa. O DelBicos junta essas duas pontas em um app para **Android, iOS e web**.
 
-- A diminuição do translado entre cliente e profissional, que causaria a redução da emissão de gases do efeito estufa nesta atividade;
-- O aumento de demanda para profissionais de diversas comunidades, contribuindo com a redução da desigualdade social;
-- A integração de indivíduos no ciclo de consumo de serviços locais, levando à melhora na qualidade de vida;
-- O acompanhamento das atividades e avaliações, levando a melhor confiabilidade e segurança.
+<table>
+  <tr>
+    <th width="50%">🙋 Para quem contrata</th>
+    <th width="50%">🧰 Para quem trabalha</th>
+  </tr>
+  <tr valign="top">
+    <td>
+      🔎 Busca por categoria, serviço e dia<br>
+      📅 Agendamento e pagamento no app<br>
+      💬 Chat com o profissional<br>
+      📍 Acompanhamento do atendimento<br>
+      ⭐ Avaliação depois do serviço
+    </td>
+    <td>
+      🗂️ Painel com a agenda do dia<br>
+      🏠 Clientes perto de onde já atua<br>
+      ✅ Check-in do atendimento<br>
+      💬 Conversa direta com o cliente<br>
+      🏅 Reputação construída pelas avaliações
+    </td>
+  </tr>
+</table>
 
-> Os dois grupos destacados no problema descrito, compõem o público-alvo deste projeto.
-
-> > 📌 **Status:** $\color{Apricot}{Em\ desenvolvimento}$
-
-🔗 **Repositório de documentação:** [DelBicos Docs](https://github.com/DelBicos/docs)
+> 🤖 Tem dúvida? O **assistente** do app responde e ajuda a encontrar o serviço certo.<br>
+> 🎨 Temas **claro**, **escuro** e de **alto contraste**.
 
 <br>
 
-## 🎬 Apresentação
+## 🌱 Por que isso importa
 
-A aplicação está no ar em [azure.delbicos.com.br](https://azure.delbicos.com.br). Abaixo, o vídeo de pitch e os fluxos principais da navegação.
-
-<image src="https://github.com/DelBicos/frontend/raw/main/assets/delbicos_pitch_HD.gif" alt="Vídeo PITCH do projeto DelBicos" width="80%">
-<p>Vídeo PITCH do projeto DelBicos
-<p>
-<image src="https://github.com/DelBicos/frontend/raw/main/assets/nav-busca.gif" alt="Início e busca por categoria, serviço e dia" width="80%">
-<p>Início e busca por categoria, serviço e dia
-<p>
-<image src="https://github.com/DelBicos/frontend/raw/main/assets/nav-login.gif" alt="Login com e-mail e senha" width="80%">
-<p>Login com e-mail e senha
-<p>
-<image src="https://github.com/DelBicos/frontend/raw/main/assets/nav-agendamento.gif" alt="Perfil do profissional, agendamento e pagamento" width="80%">
-<p>Perfil do profissional, agendamento e pagamento
-<p>
-<image src="https://github.com/DelBicos/frontend/raw/main/assets/nav-area-cliente.gif" alt="Área do cliente: agendamentos e perfil" width="80%">
-<p>Área do cliente: agendamentos e perfil
-<p>
-<image src="https://github.com/DelBicos/frontend/raw/main/assets/nav-painel-profissional.gif" alt="Painel do profissional" width="80%">
-<p>Painel do profissional
-<p>
-<image src="https://github.com/DelBicos/frontend/raw/main/assets/nav-temas.gif" alt="Temas claro, escuro e alto contraste" width="80%">
-<p>Temas claro, escuro e alto contraste
-<p>
-<image src="https://github.com/DelBicos/frontend/raw/main/assets/nav-assistente.gif" alt="Assistente (chatbot)" width="80%">
-<p>Assistente (chatbot)
+| 🌍 | 🤝 | 🏡 | 🛡️ |
+| :---: | :---: | :---: | :---: |
+| **Menos deslocamento**<br><sub>trajetos curtos, menos emissão de gases</sub> | **Mais renda local**<br><sub>demanda para profissionais da comunidade</sub> | **Bairro mais vivo**<br><sub>mais gente no consumo de serviços locais</sub> | **Mais confiança**<br><sub>histórico e avaliações de cada atendimento</sub> |
 
 <br>
 
-## 🎨 Prototype
+## 🎬 Veja em ação
 
-O protótipo do DelBicos no Figma serve como uma demonstração visual interativa das funcionalidades centrais do sistema. Ele apresenta a página inicial, a navegação para pesquisa de profissionais, os fluxos de cadastro e login de usuários, além das interações de agendamento de serviços e pagamentos. Embora a página do administrador esteja desenvolvida, as áreas dedicadas aos perfis de cliente e profissional ainda estão em fase de finalização.
+<p align="center">
+  <img src="https://github.com/DelBicos/frontend/raw/main/assets/delbicos_pitch_HD.gif" alt="Vídeo pitch do DelBicos" width="85%">
+</p>
 
-🔗 👉 [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/proto/1xZfYHmDwbr9aaqoh5ddxN/DelBicosV2?node-id=1364-969&t=tZpzceJg13szkrPk-1)
+<details>
+  <summary><b>👀 Ver os fluxos do app</b></summary>
+  <br>
+  <table>
+    <tr>
+      <td align="center" width="50%"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-busca.gif" alt="Início e busca" width="100%"><br><sub>🔎 Início e busca</sub></td>
+      <td align="center" width="50%"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-agendamento.gif" alt="Agendamento e pagamento" width="100%"><br><sub>📅 Agendamento e pagamento</sub></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-area-cliente.gif" alt="Área do cliente" width="100%"><br><sub>🙋 Área do cliente</sub></td>
+      <td align="center"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-painel-profissional.gif" alt="Painel do profissional" width="100%"><br><sub>🧰 Painel do profissional</sub></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-login.gif" alt="Login" width="100%"><br><sub>🔐 Login</sub></td>
+      <td align="center"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-assistente.gif" alt="Assistente" width="100%"><br><sub>🤖 Assistente</sub></td>
+    </tr>
+    <tr>
+      <td align="center" colspan="2"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-temas.gif" alt="Temas claro, escuro e alto contraste" width="50%"><br><sub>🎨 Temas claro, escuro e alto contraste</sub></td>
+    </tr>
+  </table>
+</details>
 
 <br>
 
-## 🛠️ Tecnologies
+## 🧩 Como as peças se conectam
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white) ![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white) ![Express](https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white) ![MaterialUI](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white) ![Node](https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Zustand](https://img.shields.io/badge/Zustand-007ACC?style=for-the-badge&logo=React&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Penpot](https://img.shields.io/badge/Penpot-000000?style=for-the-badge&logo=penpot&logoColor=white) ![Gimp](https://img.shields.io/badge/gimp-5C5543?style=for-the-badge&logo=gimp&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=Inkscape&logoColor=white) ![Vscode](https://img.shields.io/badge/Vscode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+```mermaid
+flowchart LR
+  U(["🙋 Cliente<br>🧰 Profissional"]) --> APP["📱 App<br>Expo · React Native"]
+  APP <-->|REST| API["⚙️ API<br>Node · Express"]
+  APP <-.->|Socket.io| API
+  API --> PG[("🐘 PostgreSQL<br>negócio")]
+  API --> MG[("🍃 MongoDB<br>chat e logs")]
+  API --> NLP["🧠 Serviço de PLN<br>Python · FastAPI"]
+  API --> ST["💳 Stripe<br>pagamentos"]
 
-<br>
-
-## 👥 Team
-
-|                        Nome                        | Função                                 |
-| :------------------------------------------------: | -------------------------------------- |
-|  [Fernando Chibli](https://github.com/fershibli)   | _CTO e Desenvolvedor FullStack_        |
-| [Douglas Wenzel](https://github.com/douglaswenzel) | _Scrum Master e Desenvolvedor FullStack_ |
-|   [Isabel Maito](https://github.com/isabelmaito)   | _Designer e Desenvolvedora FullStack_  |
-
-<br>
-
-## 📝 Project Structure
-
+  classDef orange fill:#FC8200,stroke:#D07100,color:#000
+  classDef blue fill:#005A93,stroke:#003366,color:#fff
+  classDef db fill:#FFE3BF,stroke:#FC8200,color:#000
+  class U orange
+  class PG,MG db
+  class APP,API,NLP,ST blue
 ```
-frontend
-├── src
-│  ├── api             # Legado (auth, chatbot, pagamentos). Chamadas novas vão para as stores
-│  ├── assets          # Imagens e fontes
-│  ├── components
-│  │  ├── features     # Componentes com regra de negócio (agenda, gestão do agendamento...)
-│  │  ├── layout       # Cabeçalho, navegação inferior, container de página
-│  │  └── ui           # Peças reutilizáveis (botão, campos, selo de verificado...)
-│  ├── config          # Variáveis de ambiente do app
-│  ├── hooks           # Hooks reutilizáveis (voz, sockets de chat e localização, sessão do chatbot)
-│  ├── lib             # Integrações de plataforma (HTTP, Stripe, upload, logger) e regras espelhadas do servidor
-│  ├── utils           # Funções puras (erros, formatação, estilos só-web, nomes de ícones)
-│  ├── screens         # Telas e navegação (public / private: admin, chat, chatbot, client, professional, tickets)
-│  ├── stores          # Estado global (Zustand) e único lugar que fala com a API
-│  └── theme           # Cores e temas (claro, escuro, alto contraste)
-├── patches            # Correções de dependências aplicadas no npm install (patch-package)
-├── docs               # Guias e relatórios
-├── public             # Configuração do site estático
-├── nginx              # Templates do contêiner de produção
-├── scripts            # Scripts do Android (Gradle) e de sincronização das regras
-├── app.json           # Configuração do Expo (plugins, permissões)
-└── .agents/rules      # Regras de arquitetura do projeto (fonte do CLAUDE.md e AGENTS.md)
-```
-
-> As pastas `ios/` e `android/` são **geradas** (`expo prebuild`) e não são versionadas.
-> `npm run ios` / `npm run android` criam a pasta sozinhos; a fonte de verdade é o `app.json`.
 
 <br>
 
 ## 📦 Repositórios
 
-| Repositório | Descrição |
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>📱<br><a href="https://github.com/DelBicos/frontend">frontend</a></h3>
+      App Expo (React Native) para Android, iOS e web
+    </td>
+    <td align="center" width="33%">
+      <h3>⚙️<br><a href="https://github.com/DelBicos/backend">backend</a></h3>
+      API, tempo real e serviço de PLN do chatbot
+    </td>
+    <td align="center" width="33%">
+      <h3>📚<br><a href="https://github.com/DelBicos/docs">docs</a></h3>
+      Documentação das disciplinas, requisitos e apresentações
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## 🛠️ Tecnologias
+
+| Área | Ferramentas |
 | :-- | :-- |
-| [DelBicos/frontend](https://github.com/DelBicos/frontend) | Aplicativo Expo (React Native) para Android, iOS e web |
-| [DelBicos/backend](https://github.com/DelBicos/backend) | API, tempo real e serviço de PLN do chatbot |
-| [DelBicos/docs](https://github.com/DelBicos/docs) | Documentação das disciplinas, requisitos e apresentações |
+| **📱 App** | ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Zustand](https://img.shields.io/badge/Zustand-007ACC?style=for-the-badge&logo=React&logoColor=white) ![MaterialUI](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
+| **📲 Nativo** | ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) |
+| **⚙️ API** | ![Node](https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white) |
+| **🗄️ Dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) |
+| **🚀 Entrega e testes** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white) ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/Vscode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
+| **🎨 Design** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Penpot](https://img.shields.io/badge/Penpot-000000?style=for-the-badge&logo=penpot&logoColor=white) ![Gimp](https://img.shields.io/badge/gimp-5C5543?style=for-the-badge&logo=gimp&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=Inkscape&logoColor=white) |
+
+<br>
+
+## 👥 Quem faz
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/fershibli"><img src="https://github.com/fershibli.png?size=200" width="110" alt="Fernando Chibli"><br><b>Fernando Chibli</b></a><br>
+      <sub>CTO e Desenvolvedor FullStack</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/douglaswenzel"><img src="https://github.com/douglaswenzel.png?size=200" width="110" alt="Douglas Wenzel"><br><b>Douglas Wenzel</b></a><br>
+      <sub>Scrum Master e Desenvolvedor FullStack</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/isabelmaito"><img src="https://github.com/isabelmaito.png?size=200" width="110" alt="Isabel Maito"><br><b>Isabel Maito</b></a><br>
+      <sub>Designer e Desenvolvedora FullStack</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<p align="center">
+  <sub>🧡 Feito ao longo de seis semestres de Projeto Interdisciplinar · <a href="https://azure.delbicos.com.br">azure.delbicos.com.br</a></sub>
+</p>
