@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://azure.delbicos.com.br"><img src="https://img.shields.io/badge/▶_Abrir_o_app-FC8200?style=for-the-badge" alt="Abrir o app"></a>
-  <a href="https://www.figma.com/proto/1xZfYHmDwbr9aaqoh5ddxN/DelBicosV2?node-id=1364-969&t=tZpzceJg13szkrPk-1"><img src="https://img.shields.io/badge/Protótipo-005A93?style=for-the-badge&logo=figma&logoColor=white" alt="Protótipo no Figma"></a>
   <a href="https://github.com/DelBicos/docs"><img src="https://img.shields.io/badge/Documentação-005A93?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentação"></a>
   <img src="https://img.shields.io/badge/status-em_desenvolvimento-FFE3BF?style=for-the-badge&labelColor=0A4C7A" alt="Status: em desenvolvimento">
 </p>
