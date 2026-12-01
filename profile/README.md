@@ -64,19 +64,19 @@ Profissionais informais têm dificuldade para conseguir clientes perto de onde a
   <br>
   <table>
     <tr>
-      <td align="center" width="50%"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-busca.gif" alt="Início e busca" width="100%"><br><sub>🔎 Início e busca</sub></td>
-      <td align="center" width="50%"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-agendamento.gif" alt="Agendamento e pagamento" width="100%"><br><sub>📅 Agendamento e pagamento</sub></td>
+      <td align="center" colspan="2"><img src="assets/nav-agendamento.gif" alt="Agendamento de ponta a ponta: serviço e dia, profissional e horário, pagamento, aceite, deslocamento com mapa e GPS, check-in e atendimento" width="100%"><br><sub>📅 Agendamento de ponta a ponta: pedido, pagamento, aceite do profissional, mapa com GPS em tempo real, código de check-in e atendimento em andamento</sub></td>
     </tr>
     <tr>
-      <td align="center"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-area-cliente.gif" alt="Área do cliente" width="100%"><br><sub>🙋 Área do cliente</sub></td>
-      <td align="center"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-painel-profissional.gif" alt="Painel do profissional" width="100%"><br><sub>🧰 Painel do profissional</sub></td>
+      <td align="center" width="50%"><img src="assets/nav-busca.gif" alt="Busca pelo que você precisa" width="100%"><br><sub>🔎 Busca pelo que você precisa</sub></td>
+      <td align="center" width="50%"><img src="assets/nav-assistente.gif" alt="Assistente" width="100%"><br><sub>🦉 Assistente, também para quem não entrou</sub></td>
     </tr>
     <tr>
-      <td align="center"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-login.gif" alt="Login" width="100%"><br><sub>🔐 Login</sub></td>
-      <td align="center"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-assistente.gif" alt="Assistente" width="100%"><br><sub>🤖 Assistente</sub></td>
+      <td align="center"><img src="assets/nav-area-cliente.gif" alt="Área do cliente" width="100%"><br><sub>🙋 Área do cliente</sub></td>
+      <td align="center"><img src="assets/nav-painel-profissional.gif" alt="Painel do profissional" width="100%"><br><sub>🧰 Painel do profissional</sub></td>
     </tr>
     <tr>
-      <td align="center" colspan="2"><img src="https://github.com/DelBicos/frontend/raw/main/assets/nav-temas.gif" alt="Temas claro, escuro e alto contraste" width="50%"><br><sub>🎨 Temas claro, escuro e alto contraste</sub></td>
+      <td align="center"><img src="assets/nav-login.gif" alt="Login" width="100%"><br><sub>🔐 Login</sub></td>
+      <td align="center"><img src="assets/nav-temas.gif" alt="Temas claro, escuro e alto contraste" width="100%"><br><sub>🎨 Temas claro, escuro e alto contraste</sub></td>
     </tr>
   </table>
 </details>
