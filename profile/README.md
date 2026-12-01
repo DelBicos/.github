@@ -133,7 +133,12 @@ O fluxo é PR para a `stag` e release da `stag` para a `main`. Um ambiente novo 
 
 🏗️ **Infraestrutura como código:** os recursos do Azure (API, bancos, Speech e as storages dos sites) estão descritos em arquivos Bicep, na pasta `infra/` de cada repositório. Antes de mudar algo, o `what-if` mostra a diferença entre o arquivo e o que está no ar.
 
-🗺️ **Trajeto de teste:** para demonstrar o acompanhamento em tempo real, o workflow **Iniciar trajeto de teste**, no [Actions do backend](https://github.com/DelBicos/backend/actions/workflows/simulate-trajectory.yml), leva um profissional de teste do Panorâmico Shopping até a Fatec Votorantim em 1 minuto. Quem está logado como o cliente do agendamento acompanha tudo no mapa.
+🗺️ **Trajeto de teste:** para demonstrar o acompanhamento em tempo real, o workflow **Iniciar trajeto de teste**, no [Actions do backend](https://github.com/DelBicos/backend/actions/workflows/simulate-trajectory.yml), leva um profissional de teste do Panorâmico Shopping até a Fatec Votorantim em 1 minuto. O local do agendamento passa a ser a Fatec, e a chegada é registrada pela API, como no app do profissional. Quem está logado como o cliente do agendamento acompanha tudo no mapa.
+
+<p align="center">
+  <img src="assets/nav-trajeto.gif" alt="Mapa do cliente: a corujinha do profissional anda até a Fatec Votorantim e o app mostra Prestador no local" width="85%"><br>
+  <sub>🗺️ Tela do cliente durante o trajeto de teste em stag: distância caindo até "Prestador no local!"</sub>
+</p>
 
 <br>
 
