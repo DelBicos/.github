@@ -131,6 +131,15 @@ flowchart LR
 
 O fluxo é PR para a `stag` e release da `stag` para a `main`. Um ambiente novo entra como mais um destino na Cloudflare. O desenho completo está no [README do repositório docs](https://github.com/DelBicos/docs#-ambientes-e-infraestrutura).
 
+🏗️ **Infraestrutura como código:** os recursos do Azure (API, bancos, Speech e as storages dos sites) estão descritos em arquivos Bicep, na pasta `infra/` de cada repositório. Antes de mudar algo, o `what-if` mostra a diferença entre o arquivo e o que está no ar.
+
+🗺️ **Trajeto de teste:** para demonstrar o acompanhamento em tempo real, o workflow **Iniciar trajeto de teste**, no [Actions do backend](https://github.com/DelBicos/backend/actions/workflows/simulate-trajectory.yml), leva um profissional de teste do Panorâmico Shopping até a Fatec Votorantim em 1 minuto. O local do agendamento passa a ser a Fatec, e a chegada é registrada pela API, como no app do profissional. Quem está logado como o cliente do agendamento acompanha tudo no mapa.
+
+<p align="center">
+  <img src="assets/nav-trajeto.gif" alt="Mapa do cliente: a corujinha do profissional anda até a Fatec Votorantim e o app mostra Prestador no local" width="85%"><br>
+  <sub>🗺️ Tela do cliente durante o trajeto de teste em stag: distância caindo até "Prestador no local!"</sub>
+</p>
+
 <br>
 
 ## 📦 Repositórios
@@ -139,11 +148,11 @@ O fluxo é PR para a `stag` e release da `stag` para a `main`. Um ambiente novo 
   <tr>
     <td align="center" width="33%">
       <h3>📱<br><a href="https://github.com/DelBicos/frontend">frontend</a></h3>
-      App Expo (React Native) para Android, iOS e web
+      App Expo (React Native) para Android, iOS e web, e o Bicep das storages do site
     </td>
     <td align="center" width="33%">
       <h3>⚙️<br><a href="https://github.com/DelBicos/backend">backend</a></h3>
-      API, tempo real e serviço de PLN do chatbot
+      API, tempo real, serviço de PLN do chatbot e o Bicep da API e dos bancos
     </td>
     <td align="center" width="33%">
       <h3>📚<br><a href="https://github.com/DelBicos/docs">docs</a></h3>
@@ -162,7 +171,7 @@ O fluxo é PR para a `stag` e release da `stag` para a `main`. Um ambiente novo 
 | **📲 Nativo** | ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) |
 | **⚙️ API** | ![Node](https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white) |
 | **🗄️ Dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) |
-| **🚀 Entrega e testes** | ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white) ![Eleventy](https://img.shields.io/badge/Eleventy-222222?style=for-the-badge&logo=eleventy&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white) ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/Vscode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
+| **🚀 Entrega e testes** | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logoColor=white) ![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=for-the-badge&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white) ![Eleventy](https://img.shields.io/badge/Eleventy-222222?style=for-the-badge&logo=eleventy&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white) ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/Vscode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
 | **🎨 Design** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Penpot](https://img.shields.io/badge/Penpot-000000?style=for-the-badge&logo=penpot&logoColor=white) ![Gimp](https://img.shields.io/badge/gimp-5C5543?style=for-the-badge&logo=gimp&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=Inkscape&logoColor=white) |
 
 <br>
